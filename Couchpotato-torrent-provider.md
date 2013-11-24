@@ -27,16 +27,16 @@ https://yourhost.com/couchpotato.php?user=yourname&passkey=verylongalphanumerich
 }
 
 ```
-```
-release_name: string
-torrent_id: string / int
-details_url: full url to detail page
-download_url: full url to download torrent without login so be sure to include the passkey
-imdb_id: string id of imdb url starting with "tt"
-size": 4088, integer in MB
-leechers": integer
-seeders: integer
-```
+
+* **release_name**: string
+* **torrent_id**: string / int
+* **details_url**: full url to detail page
+* **download_url**: full url to download torrent without login so be sure to include the passkey
+* **imdb_id**: string id of imdb url starting with "tt"
+* **size**: 4088, integer in MB
+* **leechers**: integer
+* **seeders**: integer
+
 
 ## Error results
 
