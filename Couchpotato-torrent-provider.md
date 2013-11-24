@@ -8,7 +8,7 @@ https://yourhost.com/couchpotato.php?user=yourname&passkey=verylongalphanumerich
 
 ## Search results
 
-```
+``` json
 {
     "results": [
         {
@@ -30,7 +30,7 @@ https://yourhost.com/couchpotato.php?user=yourname&passkey=verylongalphanumerich
 
 ## Error results
 
-```
+``` json
 {
     "error": "Reason for the error"
 }
