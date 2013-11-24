@@ -1,10 +1,23 @@
-## Parameters
-passkey: 
-user:
-imdbid:
+# TorrentCouch
+A JSON based provider for CouchPotato
 
-Example: 
-https://yourhost.com/couchpotato.php?user=yourname&passkey=verylongalphanumerichash&imdbid=tt0123938
+Herein follows documentation on how to setup your provider/host to interact with CouchPotato 
+
+The workflow is quite simple, we send a POST with username, auth/passkey and imdbid. In return we get a JSON output which we parse and utilize within CouchPotato. Benefits of using JSON are low bandwidth/CPU usage (as to scrape entire websites) and faster search result fetching 
+
+## Parameters
+* **user**: username
+* **passkey**: verylongalphanumerichash
+* **imdbid**: tt0123938 (as seen in the url bar when viewing an movie/show on imdb.com)
+* **search**: movie%20name%202008 - url encoded text search 
+
+Provider NEEDS to include both imdbid and search string options (for future development reasons)
+
+Example:
+* https://yourhost.com/couchpotato.php?user=yourname&passkey=verylongalphanumerichash&imdbid=tt0123938
+
+or
+* https://yourhost.com/couchpotato.php?user=yourname&passkey=verylongalphanumerichash&search=movie%20name
 
 ## Search results
 
@@ -17,6 +30,7 @@ https://yourhost.com/couchpotato.php?user=yourname&passkey=verylongalphanumerich
             "details_url": "http://yourhost.com/torrents.php?id=123",
             "download_url": "https://yourhost.com/download.php?ìd=123",
             "imdb_id": "tt0123938",
+            "type": "movie",
             "size": 4088,
             "leechers": 0,
             "seeders": 0
@@ -32,7 +46,8 @@ https://yourhost.com/couchpotato.php?user=yourname&passkey=verylongalphanumerich
 * **torrent_id**: string / int
 * **details_url**: full url to detail page
 * **download_url**: full url to download torrent without login so be sure to include the passkey if needed
-* **imdb_id**: string id of imdb url starting with "tt"
+* **imdb_id**: string id of imdb url starting with "tt" (optional for TV shows)
+* **type**: string containing the media type (currently accepting movie/show, show being a synonym for TV series)
 * **size**: integer in MB
 * **leechers**: integer
 * **seeders**: integer
@@ -40,9 +55,18 @@ https://yourhost.com/couchpotato.php?user=yourname&passkey=verylongalphanumerich
 
 ## Error results
 
+We expect all errors to be returned with key "error", all other messages will be ignored by default
 ``` json
 {
     "error": "Reason for the error"
 }
 
 ```
+
+## Sample PHP script
+
+-- Placeholder, will contain a PHP script to output JSON (for torrent tracker SW Gazelle of what. CD)
+
+## Usage in CouchPotato
+
+Simply enter the full path to the .php file including http:// or https:// (torrent provider needs to provide this information), username and auth/passkey. Optionally set ratio and seed hours for each individual provider
