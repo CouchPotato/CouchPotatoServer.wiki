@@ -10,7 +10,7 @@ https://yourhost.com/couchpotato.php?user=yourname&passkey=verylongalphanumerich
 
 ```
 {
-    results": [
+    "results": [
         {
             "release_name": "Iron.Man.Theatrical.2008.1080p.AC-3.BluRay-PS3-TEAM",
             "torrent_id": "280",
@@ -24,6 +24,15 @@ https://yourhost.com/couchpotato.php?user=yourname&passkey=verylongalphanumerich
         ...
     ],
     "total_results": 4 (int)
+}
+
+```
+
+## Error results
+
+```
+{
+    "error": "Reason for the error"
 }
 
 ```
