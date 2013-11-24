@@ -12,10 +12,10 @@ https://yourhost.com/couchpotato.php?user=yourname&passkey=verylongalphanumerich
 {
     "results": [
         {
-            "release_name": "Iron.Man.Theatrical.2008.1080p.AC-3.BluRay-PS3-TEAM",
-            "torrent_id": "280",
-            "details_url": "https://pixelhd.me/torrents.php?id=259",
-            "download_url": "https://pixelhd.me/torrents.php?action=download&amp;authkey=&amp;torrent_pass=&amp;id=280",
+            "release_name": "Movie.Name.2008.1080p.AC-3.BluRay-ReleaseGroup",
+            "torrent_id": "123",
+            "details_url": "http://yourhost.com/torrents.php?id=123", (full url to detail page)
+            "download_url": "https://yourhost.com", (full url to download torrent without login)
             "imdb_id": "tt0371746",
             "size": 4088, (int MB)
             "leechers": 0, (int)
