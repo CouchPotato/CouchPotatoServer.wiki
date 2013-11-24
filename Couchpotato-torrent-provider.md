@@ -23,7 +23,7 @@ https://yourhost.com/couchpotato.php?user=yourname&passkey=verylongalphanumerich
         },
         ...
     ],
-    "total_results": 1
+    "total_results": 4
 }
 
 ```
