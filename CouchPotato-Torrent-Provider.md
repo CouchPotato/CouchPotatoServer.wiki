@@ -1,4 +1,15 @@
+## Parameters
+passkey: 
+user:
+imdbid:
+
+Example: 
+https://yourhost.com/couchpotato.php?user=yourname&passkey=verylongalphanumerichash&imdbid=tt0123938
+
+## Search results
+
 ```
+{
     results": [
         {
             "release_name": "Iron.Man.Theatrical.2008.1080p.AC-3.BluRay-PS3-TEAM",
