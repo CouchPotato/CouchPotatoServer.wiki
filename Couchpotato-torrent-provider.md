@@ -33,7 +33,7 @@ https://yourhost.com/couchpotato.php?user=yourname&passkey=verylongalphanumerich
 * **details_url**: full url to detail page
 * **download_url**: full url to download torrent without login so be sure to include the passkey
 * **imdb_id**: string id of imdb url starting with "tt"
-* **size**: 4088, integer in MB
+* **size**: integer in MB
 * **leechers**: integer
 * **seeders**: integer
 
