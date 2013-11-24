@@ -15,7 +15,7 @@ https://yourhost.com/couchpotato.php?user=yourname&passkey=verylongalphanumerich
             "release_name": "Movie.Name.2008.1080p.AC-3.BluRay-ReleaseGroup",
             "torrent_id": "123",
             "details_url": "http://yourhost.com/torrents.php?id=123",
-            "download_url": "https://yourhost.com",
+            "download_url": "https://yourhost.com/download.php?ìd=123",
             "imdb_id": "tt0371746",
             "size": 4088,
             "leechers": 0,
