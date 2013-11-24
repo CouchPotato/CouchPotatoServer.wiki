@@ -14,18 +14,28 @@ https://yourhost.com/couchpotato.php?user=yourname&passkey=verylongalphanumerich
         {
             "release_name": "Movie.Name.2008.1080p.AC-3.BluRay-ReleaseGroup",
             "torrent_id": "123",
-            "details_url": "http://yourhost.com/torrents.php?id=123", # (full url to detail page)
-            "download_url": "https://yourhost.com", # (full url to download torrent without login)
+            "details_url": "http://yourhost.com/torrents.php?id=123",
+            "download_url": "https://yourhost.com",
             "imdb_id": "tt0371746",
-            "size": 4088, # (int MB)
-            "leechers": 0, # (int)
-            "seeders": 0 # (int)
+            "size": 4088,
+            "leechers": 0,
+            "seeders": 0
         },
         ...
     ],
     "total_results": 4 (int)
 }
 
+```
+```
+release_name: string
+torrent_id: string / int
+details_url: full url to detail page
+download_url: full url to download torrent without login so be sure to include the passkey
+imdb_id: string id of imdb url starting with "tt"
+size": 4088, integer in MB
+leechers": integer
+seeders: integer
 ```
 
 ## Error results
