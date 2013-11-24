@@ -3,7 +3,7 @@ A JSON based provider for CouchPotato
 
 Herein follows documentation on how to setup your provider/host to interact with CouchPotato 
 
-The workflow is quite simple, we send a POST with username, auth/passkey and imdbid. In return we get a JSON output which we parse and utilize within CouchPotato. Benefits of using JSON are low bandwidth/CPU usage (as to scrape your entire site) and faster search result fetching 
+The workflow is quite simple, we send a POST with username, auth/passkey and imdbid. In return we get a JSON output which we parse and utilize within CouchPotato. Benefits of using JSON are low bandwidth/CPU usage (as to scrape your entire site) and faster search results
 
 ## Parameters
 * **user**: username
