@@ -16,14 +16,14 @@ https://yourhost.com/couchpotato.php?user=yourname&passkey=verylongalphanumerich
             "torrent_id": "123",
             "details_url": "http://yourhost.com/torrents.php?id=123",
             "download_url": "https://yourhost.com/download.php?ìd=123",
-            "imdb_id": "tt0371746",
+            "imdb_id": "tt0123938",
             "size": 4088,
             "leechers": 0,
             "seeders": 0
         },
         ...
     ],
-    "total_results": 4
+    "total_results": 1
 }
 
 ```
@@ -31,7 +31,7 @@ https://yourhost.com/couchpotato.php?user=yourname&passkey=verylongalphanumerich
 * **release_name**: string
 * **torrent_id**: string / int
 * **details_url**: full url to detail page
-* **download_url**: full url to download torrent without login so be sure to include the passkey
+* **download_url**: full url to download torrent without login so be sure to include the passkey if needed
 * **imdb_id**: string id of imdb url starting with "tt"
 * **size**: integer in MB
 * **leechers**: integer
