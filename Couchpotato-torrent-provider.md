@@ -69,7 +69,7 @@ Here is an PHP sample of what you're provider should look like, keep in mind **s
 
 https://github.com/AtheistP3ace/CouchTaterInterface (based on Gazelle, torrent tracker created by/for what.cd)
 
-PS; we need more examples ;)
+PS; we need more samples ;)
 
 ## Usage in CouchPotato
 
