@@ -9,7 +9,7 @@ The workflow is quite simple, we send a GET with username, auth/passkey and imdb
 **Does CouchPotato store my username and/or passkey?**
 Yes, we store it localy to access the provider when needed
 
-**Does CouchPotato in any way transmit my credentials to an external source? **
+**Does CouchPotato in any way transmit my credentials to an external source?**
 No, CouchPotato only uses the credentials to interface with given provider
 
 **Why not use RSS feeds?**
