@@ -60,7 +60,7 @@ or
 * **torrent_id**: string / int
 * **details_url**: full url to detail page
 * **download_url**: full url to download torrent without login so be sure to include the passkey if needed
-* **imdb_id**: string id of imdb url starting with "tt" (mandatory for Movies, optional for TV shows)
+* **imdb_id**: string id of imdb url starting with "tt" (mandatory for Movies, optional for TV series)
 * **type**: string containing the media type (currently accepting movie/show, show being a synonym for TV series)
 * **freeleech**: string with true/false
 * **size**: integer in MB
