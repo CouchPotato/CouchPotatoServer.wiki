@@ -13,7 +13,7 @@ Yes, we store it locally to access the provider when needed
 No, Couch Potato only uses the credentials to interface with associated provider
 
 * **Why not use RSS feeds?**
-Because it's not possible to do a backlog search using feeds. They're static (and honestly quite outdated) and we're dynamic :-)
+Because it's not possible to do a backlog search using feeds. They're static (and honestly quite outdated in terms of innovation) and we're dynamic :-)
 
 
 If you got other issue's/questions send us an issue over [here](https://github.com/RuudBurger/CouchPotatoServer/issues) and we'll answer when we can!
