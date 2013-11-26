@@ -5,6 +5,18 @@ Herein follows documentation on how to setup your provider/host to interact with
 
 The workflow is quite simple, we send a GET with username, auth/passkey and imdbid. In return we get a JSON output which we parse and utilize within CouchPotato. Benefits of using JSON are low bandwidth/CPU usage (as to scrape your entire site) and faster search results
 
+## Questions and awnsers
+**Does CouchPotato store my username and/or passkey?**
+Yes, we store it localy to access the provider when needed
+
+**Does CouchPotato in any way transmit my credentials to an external source? **
+No, CouchPotato only uses the credentials to interface with given provider
+
+**Why not use RSS feeds?**
+Because it's not possible to search using RSS feed, they're static and backlog would not function.
+
+If you got other issue's/questions send us an issue over [here](https://github.com/RuudBurger/CouchPotatoServer/issues) and we'll awnser when we can!
+
 ## Parameters
 * **user**: username
 * **passkey**: verylongalphanumerichash
