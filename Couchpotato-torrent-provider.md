@@ -3,7 +3,7 @@ A JSON based torrent provider for CouchPotato
 
 Herein follows documentation on how to setup your provider/host to interact with CouchPotato 
 
-The workflow is quite simple, we send a GET with username, auth/passkey and imdbid. In return we get a JSON output which we parse and utilize within CouchPotato. Benefits of using JSON are low bandwidth (typical respons are between 0.1 > 10 kB)/CPU usage (as to scrape your entire site) and faster search results
+The workflow is quite simple, we send a GET with username, auth/passkey and imdbid. In return we get a JSON output which we parse and utilize within CouchPotato. Benefits of using JSON are low bandwidth (typical respons are between 0.1 > 10 kB)/CPU usage (as to scrape your entire site, 100 > 500 kB each request) and faster search results
 
 ## Questions and answers
 * **Does CouchPotato store my username and/or passkey?**
