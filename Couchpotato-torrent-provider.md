@@ -78,3 +78,6 @@ Simply enter the full path to the .php file including http:// or https:// (torre
 Example;
 
 ![TorrentPotato](http://i.imgur.com/4BZTZ7D.png)
+
+## List of working providers
+* pixel.hd
