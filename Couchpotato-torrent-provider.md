@@ -15,6 +15,9 @@ No, Couch Potato only uses the credentials to interface with associated provider
 * **Why not use RSS feeds?**
 Because it's not possible to do a backlog search using feeds. They're static (and honestly quite outdated in terms of innovation) and we're dynamic :-)
 
+* **How many hits can we expect from a CouchPotato client?**
+It depends on the user (as they got the option to change intervals), but the default setting is set to 1  request/day
+
 
 If you got other issue's/questions send us an issue over [here](https://github.com/RuudBurger/CouchPotatoServer/issues) and we'll answer when we can!
 
