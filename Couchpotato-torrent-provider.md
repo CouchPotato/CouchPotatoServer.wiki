@@ -44,7 +44,7 @@ or
             "download_url": "https://yourhost.com/download.php?ìd=123",
             "imdb_id": "tt0123938",
             "type": "movie",
-            "freeleech": "false",
+            "freeleech": false,
             "size": 4088,
             "leechers": 0,
             "seeders": 0
@@ -62,7 +62,7 @@ or
 * **download_url**: full url to download torrent without login so be sure to include the passkey if needed
 * **imdb_id**: string id of imdb url starting with "tt" (mandatory for Movies, optional for TV series)
 * **type**: string containing the media type (currently accepting movie/show, show being a synonym for TV series)
-* **freeleech**: string with true/false
+* **freeleech**: boolean with true/false
 * **size**: integer in MB
 * **leechers**: integer
 * **seeders**: integer
