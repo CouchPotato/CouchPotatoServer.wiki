@@ -1,5 +1,5 @@
 # TorrentPotato
-A JSON based provider for CouchPotato
+A JSON based torrent provider for CouchPotato
 
 Herein follows documentation on how to setup your provider/host to interact with CouchPotato 
 
