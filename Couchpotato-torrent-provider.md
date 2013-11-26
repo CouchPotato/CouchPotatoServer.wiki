@@ -70,3 +70,6 @@ We expect all errors to be returned with key "error", all other messages will be
 ## Usage in CouchPotato
 
 Simply enter the full path to the .php file including http:// or https:// (torrent provider needs to provide this information), username and auth/passkey. Optionally set ratio and seed hours for each individual provider
+
+Example;
+![TorrentPotato](http://i.imgur.com/4BZTZ7D.png)
