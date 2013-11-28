@@ -47,7 +47,6 @@ or
             "download_url": "https://yourhost.com/download.php?ìd=123",
             "imdb_id": "tt0123938",
             "type": "movie",
-            "freeleech": false,
             "size": 4088,
             "leechers": 0,
             "seeders": 0
