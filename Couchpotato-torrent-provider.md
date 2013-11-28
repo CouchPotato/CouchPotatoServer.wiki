@@ -46,6 +46,7 @@ or
             "details_url": "http://yourhost.com/torrents.php?id=123",
             "download_url": "https://yourhost.com/download.php?ìd=123",
             "imdb_id": "tt0123938",
+            "freeleech": true,
             "type": "movie",
             "size": 4088,
             "leechers": 0,
