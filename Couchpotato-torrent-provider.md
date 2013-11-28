@@ -16,7 +16,7 @@ No, Couch Potato only uses the credentials to interface with associated provider
 Because it's not possible to do a backlog search using feeds. They're static (and honestly quite outdated in terms of innovation) and we're dynamic :-)
 
 * **How many hits can we expect from a CouchPotato client?**
-It depends on the user (as they got the option to change intervals), but the default setting is set to 1  request/day
+It depends on the user (as they got the option to change intervals), but the default setting is set to 1  search per day. Limiting the requests to 1 per second, to not fully DDOS your server when looking for new movies ;)
 
 
 If you got other issue's/questions send us an issue over [here](https://github.com/RuudBurger/CouchPotatoServer/issues) and we'll answer when we can!
