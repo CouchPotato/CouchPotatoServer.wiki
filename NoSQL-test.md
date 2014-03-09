@@ -10,7 +10,7 @@ Before you can start you need to do a few things:
 
 1. Use a git install. 
 2. Know git and terminal well enough to pull from a different branch
-3. Backup you data folder. I'm not saying everything will be lost, but you know, it could. So better be safe.
+3. **Backup you data folder**. I'm not saying everything will be lost, but you know, it could. So better be safe.
 4. Shutdown CP
 5. Checkout the `nosql` branch with `git fetch origin` + `git checkout -b nosql origin/nosql`
 6. Remove leftover .pyc files `find your/path/to/ -name "*.pyc" -exec rm -rf {} \;` (This is normally done by the updater, which we don't use to update now ;))
