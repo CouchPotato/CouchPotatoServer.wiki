@@ -16,6 +16,8 @@ Before you can start you need to do a few things:
 6. Remove leftover .pyc files `find your/path/to/ -name "*.pyc" -exec rm -rf {} \;` (This is normally done by the updater, which we don't use to update now ;))
 7. Start CP like you normally would, it will start migrate
 8. Please [post the migration times here](https://github.com/RuudBurger/CouchPotatoServer/issues/2955)
+9. Check if all your wanted and managed movies are still there
+10. Check if ignored/seeding/downloaded release are still listed
 
 ***
 
