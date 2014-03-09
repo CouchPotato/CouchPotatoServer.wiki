@@ -21,6 +21,7 @@ Before you can start you need to do a few things:
 8. Please [post the migration times here](https://github.com/RuudBurger/CouchPotatoServer/issues/2955)
 9. Check if all your wanted and managed movies are still there
 10. Check if ignored/seeding/downloaded release are still listed
+11. Check if you categories, profiles and quality sizes (if you changed them) are still correct in settings
 
 ***
 
