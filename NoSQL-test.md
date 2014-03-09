@@ -6,8 +6,8 @@ Almost everything was saved to SQLite which cause locked tables and other weird 
 ***
 
 ### What you can do to help
-Before I go live with it I need to test on other peoples systems. What needs to be tested then you ask? **EVERYTHING**! If you can help me out, just use CP like you normally would, don't disabled anything, use the renamer, add movies etc.
-Be aware that if there are big bugs, you might need to do this again from the beginning. Meaning a start from the backuped database, losing the movies added after the nosql test.
+Before I go live with it I need to test on other peoples systems. What needs to be tested, you ask? **EVERYTHING**! If you can help me out, just use CP like you normally would, don't disabled anything, use the renamer, add movies etc.
+Be aware that if there are big bugs, you might need to do this again from the beginning. Meaning a start from the backup-ed database, losing the movies added after the nosql test.
 
 Before you can start you need to do a few things:
 
@@ -38,4 +38,5 @@ This test isn't really useful if the bugs found aren't reported ;)
 1. Shutdown CP
 2. Rename the `couchpotato.db.old` to `couchpotato.db` in your data folder. Or use the backup you've made in step 3 above.
 3. Get back normal branch by doing a `git checkout master`
-4. Start CP
+4. Remove the "database" folder inside the CP data folder.
+5. Start CP
