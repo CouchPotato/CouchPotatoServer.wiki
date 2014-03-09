@@ -1,0 +1,23 @@
+I've been working on a NoSQL version for CP a while now and it's finally ready to test, but I need your help!
+Almost everything was saved to SQLite which cause locked tables and other weird issues on slower system, the move to the new system should prevent this.
+
+### What you can do to help
+Before I go live with it I need to test on other peoples systems. What needs to be tested then you ask? **EVERYTHING**! If you can help me out, just use CP like you normally would, don't disabled anything, use the renamer, add movies etc.
+
+### What you need to do
+Before you can start you need to do a few things:
+
+1. Use a git install. 
+2. Know git and terminal well enough to pull from a different branch
+3. Backup you data folder. I'm not saying everything will be lost, but you know, it could. So better be safe.
+4. Shutdown CP
+5. Checkout the `nosql` branch with `git fetch origin` + `git checkout -b nosql origin/nosql`
+6. Remove leftover .pyc files `find your/path/to/ -name "*.pyc" -exec rm -rf {} \;` (This is normally done by the updater, which we don't use to update now ;))
+7. Start CP like you normally would.
+
+### To stop testing
+
+1. Shutdown CP
+2. Rename the `couchpotato.db.old` to `couchpotato.db` in your data folder. Or use the backup you've made in step 3 above.
+3. Get back normal branch by doing a `git checkout master`
+4. Start CP
