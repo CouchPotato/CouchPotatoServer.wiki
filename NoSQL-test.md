@@ -1,10 +1,13 @@
 I've been working on a NoSQL version for CP a while now and it's finally ready to test, but I need your help!
 Almost everything was saved to SQLite which cause locked tables and other weird issues on slower system, the move to the new system should prevent this.
 
+** If anything is unclear on this page, please let me know **
+
 ***
 
 ### What you can do to help
 Before I go live with it I need to test on other peoples systems. What needs to be tested then you ask? **EVERYTHING**! If you can help me out, just use CP like you normally would, don't disabled anything, use the renamer, add movies etc.
+Be aware that if there are big bugs, you might need to do this again from the beginning. Meaning a start from the backuped database, losing the movies added after the nosql test.
 
 Before you can start you need to do a few things:
 
