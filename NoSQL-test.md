@@ -18,7 +18,7 @@ Before you can start you need to do a few things:
 ### Reporting bugs
 This test isn't really useful if the bugs found aren't reported ;)
 
-1. Tag the issues with [nosql] so I know it's for this test.
+1. Tag the issues with **[nosql]** so I know it's for this test.
 2. [Follow these guidelines when posting](https://github.com/RuudBurger/CouchPotatoServer/blob/master/contributing.md)
 
 ### To stop testing
