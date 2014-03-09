@@ -4,6 +4,8 @@ Almost everything was saved to SQLite which cause locked tables and other weird 
 ### What you can do to help
 Before I go live with it I need to test on other peoples systems. What needs to be tested then you ask? **EVERYTHING**! If you can help me out, just use CP like you normally would, don't disabled anything, use the renamer, add movies etc.
 
+***
+
 ### What you need to do
 Before you can start you need to do a few things:
 
@@ -23,9 +25,7 @@ This test isn't really useful if the bugs found aren't reported ;)
 1. Tag the issues with **[nosql]** so I know it's for this test.
 2. [Follow these guidelines when posting](https://github.com/RuudBurger/CouchPotatoServer/blob/master/contributing.md)
 
-
 ***
-
 
 ### Using the normal branch again
 
