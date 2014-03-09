@@ -1,5 +1,5 @@
 I've been working on a NoSQL version for CP a while now and it's finally ready to test, but I need your help!
-Almost everything was saved to SQLite which cause locked tables and other weird issues on slower system, the move to the new system should prevent this.
+Almost everything was saved to SQLite which cause locked tables and other weird issues on slower system, the move to the new system should prevent this. But also should make adding new stuff easier.
 
 **If anything is unclear on this page, please let me know**
 
