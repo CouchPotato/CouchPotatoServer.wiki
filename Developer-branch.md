@@ -1,4 +1,4 @@
-I've been working on a NoSQL version for CP a while now and it's finally ready to test, but I need your help!
+I've been working on a NoSQL version for CP a while now and it's ready to test on a bigger scale, but I need your help!
 Almost everything was saved to SQLite which cause locked tables and other weird issues on slower system, the move to the new system should prevent this. But also should make adding new stuff easier.
 
 **If anything is unclear on this page, please let me know**
@@ -6,7 +6,7 @@ Almost everything was saved to SQLite which cause locked tables and other weird 
 ***
 
 ### What you can do to help
-Before I go live with it I need to test on other peoples systems. What needs to be tested, you ask? **EVERYTHING**! If you can help me out, just use CP like you normally would, don't disabled anything, use the renamer, add movies etc.
+Before I merge it on the master I need to test on other peoples systems. What needs to be tested, you ask? **EVERYTHING**! If you can help me out, just use CP like you normally would, don't disabled anything, use the renamer, add movies etc.
 Be aware that if there are big bugs, you might need to do this again from the beginning. Meaning a start from the backup-ed database, losing the movies added after the nosql test.
 
 Before you can start you need to do a few things:
@@ -15,7 +15,7 @@ Before you can start you need to do a few things:
 2. Know git and terminal well enough to pull from a different branch
 3. **Backup you data folder**. I'm not saying everything will be lost, but you know, it could. So better be safe.
 4. Shutdown CP
-5. Checkout the `nosql` branch with `git fetch origin` + `git checkout -b nosql origin/nosql`
+5. Checkout the `develop` branch with `git fetch origin` + `git checkout -b develop origin/develop`
 6. Remove leftover .pyc files `find your/path/to/ -name "*.pyc" -exec rm -rf {} \;` (This is normally done by the updater, which we don't use to update now ;))
 7. Start CP like you normally would, it will start migrate
 8. Please [post the migration times here](https://github.com/RuudBurger/CouchPotatoServer/issues/2955)
@@ -28,8 +28,7 @@ Before you can start you need to do a few things:
 ### Reporting bugs
 This test isn't really useful if the bugs found aren't reported ;)
 
-1. Tag the issues with **[nosql]** so I know it's for this test.
-2. [Follow these guidelines when posting](https://github.com/RuudBurger/CouchPotatoServer/blob/master/contributing.md)
+1. [Follow these guidelines when posting](https://github.com/RuudBurger/CouchPotatoServer/blob/develop/contributing.md)
 3. Get a big (mental) hug for helping me out
 
 ***
