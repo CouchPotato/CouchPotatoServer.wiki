@@ -1,4 +1,4 @@
-I've been working on a NoSQL version for CP a while now and it's ready to test on a bigger scale, but I need your help!
+I've been working on a NoSQL version for CP a while now and it's ready to test on a bigger scale, but I need your help! **The develop branch is currently 375 commits ahead of the master.**
 Almost everything was saved to SQLite which cause locked tables and other weird issues on slower system, the move to the new system should prevent this. But also should make adding new stuff easier.
 
 **If anything is unclear on this page, please let me know**
