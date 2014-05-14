@@ -29,9 +29,12 @@ Before you can start you need to do a few things:
 This test isn't really useful if the bugs found aren't reported ;)
 
 1. [Follow these guidelines when posting](https://github.com/RuudBurger/CouchPotatoServer/blob/develop/contributing.md)
-3. Get a big (mental) hug for helping me out
+2. Get a big (mental) hug for helping me out
 
 ***
+
+### Developers using the API in their apps
+There are some small changes in the API. Please test out your app and change where needed. If anything is unclear, please let me know via ISSUEs. Make sure to tag the issue with [API], I'm happy to help.
 
 ### Using the normal branch again
 
