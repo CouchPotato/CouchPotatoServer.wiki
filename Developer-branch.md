@@ -18,7 +18,7 @@ Before you can start you need to do a few things:
 5. Checkout the `develop` branch with `git fetch origin` + `git checkout -b develop origin/develop`
 6. Remove leftover .pyc files `find your/path/to/ -name "*.pyc" -exec rm -rf {} \;` (This is normally done by the updater, which we don't use to update now ;))
 7. Start CP like you normally would, it will start migrate
-8. Please [post the migration times here](https://github.com/RuudBurger/CouchPotatoServer/issues/2955)
+8. Please [post the migration times here](https://github.com/RuudBurger/CouchPotatoServer/issues/3255)
 9. Check if all your wanted and managed movies are still there
 10. Check if ignored/seeding/downloaded release are still listed
 11. Check if you categories, profiles and quality sizes (if you changed them) are still correct in settings
