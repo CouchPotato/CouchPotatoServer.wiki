@@ -86,6 +86,7 @@ We expect all errors to be returned with key "error", all other messages will be
 Here is an PHP sample of what you're provider should look like, keep in mind **search results** section from above.
 
 https://github.com/AtheistP3ace/CouchTaterInterface (based on Gazelle, torrent tracker created by/for what.cd)
+https://github.com/swetorrentking/rartracker/blob/master/couchpotato.php (rarat.org source code)
 
 PS; we need more samples ;)
 
@@ -99,3 +100,4 @@ Example;
 
 ## List of working providers
 * pixel.hd
+* rarat.org
