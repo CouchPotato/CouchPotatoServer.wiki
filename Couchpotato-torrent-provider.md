@@ -50,7 +50,8 @@ or
             "type": "movie",
             "size": 4088,
             "leechers": 0,
-            "seeders": 0
+            "seeders": 0,
+            "publish_date": "2017-01-17T07:22:00Z"
         },
         ...
     ],
@@ -69,6 +70,7 @@ or
 * **size**: integer in MB
 * **leechers**: integer
 * **seeders**: integer
+* **publish_date**: UTC ISO 8601 date time format
 
 
 ## Error results
